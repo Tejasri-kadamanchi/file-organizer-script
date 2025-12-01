@@ -1,0 +1,54 @@
+{
+  "extensions": {
+    "Documents": [
+      ".pdf", ".doc", ".docx", ".txt", ".rtf", ".xlsx", ".xls", 
+      ".csv", ".ppt", ".pptx", ".odt", ".ods", ".pages", ".numbers"
+    ],
+    "Images": [
+      ".jpg", ".jpeg", ".png", ".gif", ".bmp", ".svg", ".ico", 
+      ".webp", ".tiff", ".psd", ".ai", ".heic", ".raw"
+    ],
+    "Videos": [
+      ".mp4", ".mkv", ".avi", ".mov", ".flv", ".wmv", ".webm",
+      ".m4v", ".3gp", ".mts", ".m2ts", ".mxf"
+    ],
+    "Audio": [
+      ".mp3", ".wav", ".flac", ".aac", ".ogg", ".wma", ".m4a",
+      ".aiff", ".ape", ".alac", ".opus"
+    ],
+    "Archives": [
+      ".zip", ".rar", ".7z", ".tar", ".gz", ".bz2", ".iso",
+      ".xz", ".cab", ".dmg"
+    ],
+    "Code": [
+      ".py", ".js", ".ts", ".java", ".cpp", ".c", ".cs", ".html",
+      ".css", ".json", ".xml", ".yaml", ".yml", ".sql", ".sh",
+      ".ps1", ".go", ".rb", ".php", ".swift", ".kt"
+    ],
+    "Executables": [
+      ".exe", ".msi", ".app", ".dmg", ".deb", ".rpm", ".apk"
+    ],
+    "Other": []
+  },
+  "skip_files": [
+    ".DS_Store",
+    "Thumbs.db",
+    "desktop.ini",
+    ".localized",
+    "$RECYCLE.BIN",
+    "System Volume Information"
+  ],
+  "skip_folders": [
+    ".git",
+    ".venv",
+    "venv",
+    "node_modules",
+    "__pycache__",
+    ".idea",
+    ".vscode",
+    "dist",
+    "build",
+    "*.egg-info"
+  ],
+  "handle_duplicates": "rename"
+}
